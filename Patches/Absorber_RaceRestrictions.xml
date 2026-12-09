@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- 让使用 HAR raceRestriction + onlyUseRaceRestrictedApparel 的种族
+     也能把 RJW Menstruation 的卫生巾/卫生棉加入可装备白名单。 -->
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Kiiro_Race"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Kiiro_Race"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Kiiro_Race"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Milira_Race"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Milira_Race"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Milira_Race"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Milira_SP_Race1"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Milira_SP_Race1"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Milira_SP_Race1"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Dragonian_Race"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Dragonian_Race"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Dragonian_Race"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alter_Dragonian"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alter_Dragonian"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alter_Dragonian"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Wolfein_Race"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Wolfein_Race"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Wolfein_Race"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Overlord"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Overlord"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Overlord"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Peacekeeper"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Peacekeeper"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Peacekeeper"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Smarty"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Smarty"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Smarty"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Bulgasal"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Bulgasal"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Bulgasal"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Myeongil"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Myeongil"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Myeongil"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Sapsal"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Sapsal"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_Sapsal"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationTest">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_MyeongilTransport"]</xpath>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_MyeongilTransport"]/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+        <match Class="PatchOperationNothing" />
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho_Mech_MyeongilTransport"]/alienRace/raceRestriction/apparelList</xpath>
+          <value>
+            <li>Absorber_Tampon</li>
+            <li>Absorber_Tampon_Dirty</li>
+            <li>Absorber_Pad</li>
+            <li>Absorber_Pad_Dirty</li>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+
+</Patch>
