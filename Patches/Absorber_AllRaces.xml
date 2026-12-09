@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!--
+    RJW Menstruation 的卫生巾/卫生棉只挂在 GenitalsBPG（生殖器）身体部位组上。
+    RJW 本体只把这个部位组加给了 Human 身体，RJW Race Support 也只给少数种族加了；
+    使用自定义身体（Kurin、Ratkin、Milira、Dragonian、Axolotl、SnowRabbit、Wolfein...）的种族
+    身体上没有这个部位，于是游戏判定"没有可穿戴的部位"，无法装备。
+    这里给这四件物品额外加上 Torso 组：任何有躯干的人形都能穿，性别限制（Female）仍有效。
+  -->
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Absorber_Tampon"]/apparel/bodyPartGroups</xpath>
+    <value>
+      <bodyPartGroups>
+        <li>GenitalsBPG</li>
+        <li>Torso</li>
+      </bodyPartGroups>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Absorber_Tampon_Dirty"]/apparel/bodyPartGroups</xpath>
+    <value>
+      <bodyPartGroups>
+        <li>GenitalsBPG</li>
+        <li>Torso</li>
+      </bodyPartGroups>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Absorber_Pad"]/apparel/bodyPartGroups</xpath>
+    <value>
+      <bodyPartGroups>
+        <li>GenitalsBPG</li>
+        <li>Torso</li>
+      </bodyPartGroups>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Absorber_Pad_Dirty"]/apparel/bodyPartGroups</xpath>
+    <value>
+      <bodyPartGroups>
+        <li>GenitalsBPG</li>
+        <li>Torso</li>
+      </bodyPartGroups>
+    </value>
+  </Operation>
+
+</Patch>

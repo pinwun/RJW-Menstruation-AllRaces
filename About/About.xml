@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RJW Menstruation - 全种族可用卫生用品</name>
+  <author>pinwun</author>
+  <packageId>adk.menstruation.allraces</packageId>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>rjw.menstruation</packageId>
+      <displayName>RJW Menstruation Cycle</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>rjw.menstruation</li>
+    <li>rim.job.world</li>
+  </loadAfter>
+  <description>让所有有人形躯干的种族都能使用 RJW Menstruation 的卫生巾和卫生棉（仅女性）。
+
+原因：这两件物品在原 mod 里只挂在 GenitalsBPG（生殖器）身体部位组上，而 RJW 本体只给 Human 身体加了这个部位，RJW Race Support 也只覆盖少数种族。使用自定义身体的种族（Kurin、Ratkin、Milira、Dragonian、Axolotl、SnowRabbit、Wolfein、Kiiro、Kimiri、Raven、Cinder 等）身体上没有该部位，所以无法装备。
+
+本补丁给这四件物品额外加上 Torso 组，因此这些种族现在也能穿戴；性别限制（仅女性）保持不变。
+
+不修改原 mod 的任何文件，可安全启用/停用，对现有存档立即生效。
+</description>
+</ModMetaData>
