@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <!--
+    HAR 的 raceRestriction 里有两个清单：
+    - apparelList      = 「只有这个种族能穿」——写进去会变成该种族独占，其它种族（包括人类）被禁止
+    - whiteApparelList = 「这个种族能穿，但不独占」——不会阻止其它种族
+    之前误写进了 apparelList，导致人类反而穿不了；这里改正：
+    先从 apparelList 里清掉（有才清，避免报错），再加到 whiteApparelList。
+  -->
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/AlienRace.ThingDef_AlienRace/alienRace/raceRestriction/apparelList/li[text()="Absorber_Tampon" or text()="Absorber_Tampon_Dirty" or text()="Absorber_Pad" or text()="Absorber_Pad_Dirty"]</xpath>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[alienRace/raceRestriction/whiteApparelList]/alienRace/raceRestriction/whiteApparelList</xpath>
+    <value>
+      <li>Absorber_Tampon</li>
+      <li>Absorber_Tampon_Dirty</li>
+      <li>Absorber_Pad</li>
+      <li>Absorber_Pad_Dirty</li>
+    </value>
+  </Operation>
+
+  <!-- 少数种族（如 Kurin 机械族的 Overlord / Smarty）没有 whiteApparelList 节点，补一个 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[alienRace/raceRestriction and not(alienRace/raceRestriction/whiteApparelList)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/AlienRace.ThingDef_AlienRace[alienRace/raceRestriction and not(alienRace/raceRestriction/whiteApparelList)]/alienRace/raceRestriction</xpath>
+      <value>
+        <whiteApparelList>
+          <li>Absorber_Tampon</li>
+          <li>Absorber_Tampon_Dirty</li>
+          <li>Absorber_Pad</li>
+          <li>Absorber_Pad_Dirty</li>
+        </whiteApparelList>
+      </value>
+    </match>
+  </Operation>
+</Patch>
